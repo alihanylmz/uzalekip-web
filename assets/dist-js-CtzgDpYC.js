@@ -1,0 +1,1 @@
+import{Kn as e}from"./index-DNcT0aqS.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
