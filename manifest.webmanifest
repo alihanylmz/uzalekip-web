@@ -1,0 +1,16 @@
+{
+  "name": "UZAL Ekip",
+  "short_name": "UZAL Ekip",
+  "description": "UZAL TEKNİK ekip uygulaması: işler, görevler, notlar",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d1422",
+  "theme_color": "#0d1422",
+  "icons": [
+    { "src": "ikon-256.png", "sizes": "256x256", "type": "image/png" },
+    { "src": "ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
