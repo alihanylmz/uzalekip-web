@@ -1,1 +1,0 @@
-import{cr as e}from"./index-CBnf3Ios.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};

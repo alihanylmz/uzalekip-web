@@ -1,0 +1,1 @@
+import{cr as e}from"./index-DGDuHm3N.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
