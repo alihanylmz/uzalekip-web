@@ -1,0 +1,1 @@
+import{pr as e}from"./index-DOFm5K92.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
