@@ -1,0 +1,1 @@
+import{_r as e}from"./index-RxEF3293.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
