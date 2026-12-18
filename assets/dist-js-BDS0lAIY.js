@@ -1,0 +1,1 @@
+import{yr as e}from"./index-DTAF2Hjk.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};

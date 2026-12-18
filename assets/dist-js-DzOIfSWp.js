@@ -1,1 +1,0 @@
-import{vr as e}from"./index-DwpBbRSg.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
